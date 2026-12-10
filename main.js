@@ -5,8 +5,6 @@ const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 // Destinos internos relativos a la raíz pública de clubcif.com.
 const destinations = {
   whatsapp: 'https://wa.me/5492996292249',
-  vacaciones: './vacaciones/',
-  campus: '',
   fpg: './festival-patagonico-de-gimnasia/',
 };
 document.querySelectorAll('[data-destination]').forEach(link => {

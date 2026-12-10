@@ -1,0 +1,69 @@
+.vac-notice-page {
+  background: #f6f7e7;
+  color: #12493b;
+}
+
+.vac-notice-page .header {
+  background: #f6f7e7;
+}
+
+.vac-notice {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  min-height: calc(100svh - var(--header-height));
+  overflow: hidden;
+  padding: clamp(136px, 20vw, 210px) 20px clamp(110px, 16vw, 180px);
+  background: #b8e8ec url("assets/paisaje-inicio.webp") center bottom / cover no-repeat;
+}
+
+.vac-decoration {
+  position: absolute;
+  pointer-events: none;
+}
+
+.vac-sun {
+  top: 16px;
+  right: 9%;
+  width: clamp(87px, 17vw, 200px);
+}
+
+.vac-cloud-left {
+  top: 24px;
+  left: -3%;
+  width: clamp(123px, 23vw, 320px);
+}
+
+.vac-cloud-right {
+  right: -5%;
+  bottom: 6%;
+  width: clamp(120px, 23vw, 310px);
+}
+
+.vac-message {
+  position: relative;
+  width: min(100%, 680px);
+  padding: clamp(24px, 5vw, 54px);
+  border-radius: 28px;
+  background: #f6f7e7;
+  box-shadow: 0 8px 32px #12493b25;
+  text-align: center;
+}
+
+.vac-message h1 {
+  margin: 0;
+  font: 400 clamp(30px, 6vw, 66px)/1.06 "astounder-squared-bb", Impact, sans-serif;
+}
+
+.vac-message p {
+  margin: 20px 0 0;
+  font-size: clamp(16px, 2.5vw, 22px);
+}
+
+.vac-message a {
+  color: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
