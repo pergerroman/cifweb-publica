@@ -1,0 +1,154 @@
+body { background: #f8eae4; color: #262626; line-height: 1.6; font-weight: 500; }
+.header { color: var(--green); border-bottom: 1px solid #27272725; }
+.wrap { width: min(88%, 1240px); margin: auto; padding-block: clamp(44px, 6vw, 88px); }
+.intro, .prices { display: grid; grid-template-columns: 1.4fr 1fr; gap: 5%; align-items: center; }
+h1, h2, h3, ol, dl, dd { margin: 0; }
+h2, h3, dd, li::before { font: 400 clamp(34px, 4vw, 62px)/1.12 var(--font-display); text-transform: uppercase; }
+h2 { color: #14663c; text-wrap: balance; }
+h3, dd { font-size: clamp(23px, 2.4vw, 36px); margin-bottom: 8px; }
+.button { background: #14663c; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4vw; }
+.schedule, mark { background: #ffbf25; font-weight: 700; }
+.schedule .wrap { padding-block: 32px; }
+.morning { background: #14663c; color: #fff5ee; }
+.morning h2 { color: inherit; }
+ol { list-style: none; padding: 36px 0 0; }
+li::before { content: counter(list-item, decimal-leading-zero); color: #ffbf25; display: block; margin-bottom: 12px; }
+.prices { grid-template-columns: 1fr 1.35fr; }
+mark { display: inline-block; padding: 4px 10px; transform: rotate(-2deg); }
+dl div { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 0; border-bottom: 1px solid #26262645; }
+dt { font-weight: 700; }
+small { display: block; font-weight: 500; }
+dd { color: #14663c; margin: 0; }
+footer { text-align: center; background: #ffbf25; padding: 48px 6%; }
+footer h2 { color: inherit; margin-bottom: 24px; }
+footer > a:last-child { text-decoration: underline; font-weight: 700; }
+@media (max-width: 820px) {
+  .intro, .prices, .grid { grid-template-columns: 1fr; gap: 24px; }
+  .intro { padding-top: 24px; }
+  .campus-art { width: min(100%, 500px); margin: auto; }
+  li { padding-left: 58px; position: relative; }
+  li::before { position: absolute; left: 0; }
+}
+/* Detalles gráficos del campus */
+.intro h2 { line-height: 1.07; }
+.intro h2 span { display: inline-block; padding: 0 .12em .05em; background: #ffbf25; color: #242424; transform: rotate(-2deg); }
+.morning { position: relative; overflow: hidden; }
+.morning::before { content: ""; position: absolute; top: -48px; right: -48px; width: clamp(120px, 16vw, 250px); aspect-ratio: 1; background: #ffbf25; clip-path: polygon(50% 0,61% 18%,80% 9%,81% 31%,100% 35%,87% 51%,100% 68%,79% 70%,78% 91%,60% 82%,50% 100%,40% 82%,21% 91%,21% 70%,0 68%,13% 51%,0 35%,19% 31%,20% 9%,39% 18%); }
+.morning h2 { max-width: 80%; }
+@media(max-width: 820px) {
+  .intro h2 { font-size: clamp(36px,10vw,54px); }
+  .intro .button { margin-top: 6px; }
+}
+.intro { padding-bottom: 36px; }
+.sports { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; padding-block: 32px 52px; border-top: 1px solid #26262630; }
+figure { margin: 0; text-align: center; }
+figure img { display: block; width: 100%; height: clamp(130px, 13vw, 195px); object-fit: contain; }
+figcaption { font: 400 clamp(20px, 2vw, 30px)/1.15 var(--font-display); text-transform: uppercase; margin-top: 12px; }
+.morning li { position: relative; }
+.morning li img { position: absolute; top: 0; left: 2.2em; height: 2.1em; width: 2.4em; object-fit: contain; font-size: clamp(19px, 2.3vw, 33px); }
+footer { position: relative; padding-inline: 20%; }
+footer img { position: absolute; width: 17%; height: 75%; object-fit: contain; top: 12%; left: 3%; }
+footer img + img { left: auto; right: 3%; }
+@media(max-width: 820px) {
+  .sports { grid-template-columns: repeat(2, 1fr); padding-block: 24px 36px; gap: 28px 10px; }
+  figure img { height: clamp(108px, 32vw, 160px); }
+  figcaption { font-size: clamp(17px, 4.7vw, 23px); }
+  .morning li { padding: 0 0 0 72px; }
+  .morning li::before { display: none; }
+  .morning li img { left: 0; width: 56px; height: 64px; }
+  footer { padding: 28px 5%; }
+  footer img { position: static; width: 32%; height: 115px; margin: 0 4% 12px; }
+}
+.prices h2 { display: flex; align-items: center; gap: .32em; }
+.prices h2 img { width: 1.45em; flex: none; }
+.other-sports {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 12px;
+  padding: 32px 5%;
+  background: #14663c;
+  color: #fff5ee;
+  border-radius: 20px;
+}
+.other-sports h2 {
+  display: inline-block;
+  background: #ffbf25;
+  color: #242424;
+  transform: rotate(-2deg);
+  padding: .04em .16em;
+  font-size: clamp(32px, 4vw, 50px);
+}
+.other-sports p { margin: 18px 0 0; max-width: 62ch; }
+.other-sports .button { background: #ffbf25; color: #242424; flex: none; font-size: 16px; }
+.other-sports .button:hover { background: #ffda78; }
+@media (max-width: 820px) {
+  .other-sports { flex-direction: column; text-align: center; padding: 28px 6%; gap: 18px; margin-top: 4px; }
+  .other-sports h2 { font-size: clamp(28px, 9vw, 42px); }
+  .other-sports p { text-wrap: pretty; }
+}
+.schedule .grid > div { position: relative; padding-left: clamp(52px, 5vw, 72px); }
+.schedule svg {
+  width: clamp(40px, 4vw, 56px);
+  position: absolute;
+  left: 0;
+  top: 2px;
+  fill: none;
+  stroke: #232323;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Esquinas suaves en los destacados inclinados del campus */
+.intro h2 span, .other-sports h2 { border-radius: .12em; }
+mark { border-radius: 4px; }
+
+.prices { row-gap: 32px; }
+.prices h2, .eligibility { grid-column: 1 / -1; }
+.eligibility {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr;
+  gap: 5%;
+  border-bottom: 1px solid #26262645;
+  padding-bottom: 28px;
+}
+.eligibility h3 { color: #14663c; font-size: clamp(23px, 2vw, 32px); text-wrap: balance; }
+.eligibility p { margin: 8px 0 0; }
+.fees p:last-child { margin-bottom: 0; }
+@media (max-width: 820px) {
+  .eligibility { grid-template-columns: 1fr; gap: 24px; }
+  .prices { row-gap: 24px; }
+  .prices dl div:first-child { padding-top: 0; }
+  figcaption { text-wrap: balance; }
+}.eligibility .ball-sports { color: #c24b0b; }
+.eligibility .gymnastics { color: #c62353; }
+.eligibility .apparatus { position: relative; padding-left: 20px; }
+.apparatus span { position: absolute; left: 0; top: 2px; font: 800 30px/1 var(--font-body); color: #cf202b; }
+
+.summer-message { background: #ffbf25; text-align: center; text-wrap: balance; }
+.summer-message .wrap { padding-block: 64px; }
+.summer-message h2 { max-width: 23ch; margin: auto; font-size: clamp(29px, 5vw, 58px); color: #12493b; }
+.summer-message p { margin: 16px auto 0; font-size: clamp(16px, 1.55vw, 22px); font-weight: 600; line-height: 1.45; }
+@media (min-width: 821px) {
+  .summer-message h2 { max-width: 17em; }
+}
+.summer-message { position: relative; overflow: hidden; }
+.summer-message > img { position: absolute; pointer-events: none; }
+.summer-message .silk { width: min(12.1vw, 155px); left: 4%; top: -36px; transform: rotate(-13deg); }
+.summer-message .springboard { width: min(16.4vw, 210px); right: 3%; bottom: -9px; transform: rotate(-9deg); }
+.summer-message .cone-front { width: min(7.42vw, 95px); left: 13%; bottom: -18px; transform: rotate(17deg); }
+.summer-message .football { width: min(6.25vw, 80px); right: 12%; top: 20px; transform: rotate(-19deg); }
+@media (min-width: 821px) {
+  .summer-message .wrap { width: 62%; }
+}
+@media (max-width: 820px) {
+  .summer-message .wrap { padding: 63px 0 74px; }
+  .summer-message .silk { width: min(17.5vw, 68px); left: 0; top: -12px; }
+  .summer-message .springboard { width: 119px; right: 0; bottom: 0; }
+  .summer-message .cone-front { width: 58px; left: 9%; bottom: -6px; }
+  .summer-message .football { width: 44px; right: 6%; top: 12px; }
+}

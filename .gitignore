@@ -3,3 +3,6 @@
 
 # Archivos temporales de editores y herramientas locales
 .playwright-cli/
+
+# Paquetes de despliegue locales
+/tmp/

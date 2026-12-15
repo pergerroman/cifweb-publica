@@ -1,4 +1,4 @@
-﻿/* Marca y medidas compartidas */
+/* Marca y medidas compartidas */
 @font-face {
   font-family: Anton;
   src: url("assets/fonts/Anton-Regular.ttf") format("truetype");
@@ -392,4 +392,53 @@ a:focus-visible, button:focus-visible, .slides:focus-visible {
 
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; transition: none !important; }
+}
+
+/* Campus de verano */
+.campus-art {
+  display: block;
+  aspect-ratio: 1.76;
+  overflow: hidden;
+  mask-image: linear-gradient(transparent, black 5% 97%, transparent),
+              linear-gradient(90deg, transparent, black 2% 98%, transparent);
+  mask-composite: intersect;
+}
+.campus-art img { position: static; display: block; width: 100%; height: auto; }
+.slide--campus { --hero-image-position: 50% 55%; }
+
+.slide--campus .button { background: #ffbf25; color: #222; }
+.slide--campus .button:hover { background: #ffda78; }
+@media (min-width: 601px) {
+  .slide--campus .hero-title { max-width: 56%; font-size: min(5.3vw, 82px); }
+  .slide--campus::after { background: linear-gradient(90deg, #041d16d9, #041d1670 45%, transparent 70%), linear-gradient(0deg, #041d1699, transparent 32%); }
+}
+@media (max-width: 600px) {
+  .slide--campus { --hero-image-position: 0% center; }
+  .slide--campus .hero-title { font-size: 9.6vw; }
+}
+.slide--campus .whistle { position: static; transform: none; width: 1.65em; height: 1.65em; object-fit: contain; }
+
+@media (max-width: 360px) {
+  .header { padding-inline: 12px; gap: 8px; }
+  .header .logo { font-size: 20px; gap: 6px; white-space: nowrap; }
+  .header .button { padding-inline: 10px; gap: 4px; white-space: nowrap; }
+  .hero-actions .button { font-size: 13px; padding-inline: 14px; gap: 10px; }
+}
+@media (max-width: 600px) and (max-height: 740px) {
+  .slides { min-height: 480px; }
+  .hero-content { padding-top: 64px; }
+}
+@media (min-width: 601px) and (max-height: 520px) {
+  :root { --header-height: 64px; }
+  .slides { min-height: 310px; }
+  .hero-content { padding: 12px 0 24px; }
+  .hero-title, .slide--campus .hero-title { font-size: 36px; max-width: 65%; }
+  .hero-subtitle { margin-top: 12px; font-size: 15px; max-width: 57%; }
+  .hero-actions { margin-top: 14px; max-width: 58%; }
+  .hero-actions .button { min-height: 44px; padding: 10px 16px; }
+  .hero-bottom { bottom: 12px; }
+}
+
+@media (max-width: 600px) {
+  .slide--campus { --hero-overlay: linear-gradient(0deg, #05160ff0, #05160fb8 35%, #05160f73 57%, transparent 80%); }
 }
